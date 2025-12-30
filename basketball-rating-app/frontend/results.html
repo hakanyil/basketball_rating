@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Results - Basketball Rating</title>
+    <link rel="stylesheet" href="assets/style.css" />
+    <script src="assets/results.js" defer></script>
+  </head>
+  <body>
+    <div class="container">
+      <header class="hero">
+        <div>
+          <span class="badge">Ratings</span>
+          <h1>Results</h1>
+          <p>Compute ratings once all ballots are submitted, then view the table.</p>
+        </div>
+        <div class="hero-meta">
+          <div class="stat">
+            <div class="stat-value">40-90</div>
+            <div class="stat-label">Scale</div>
+          </div>
+          <div class="stat">
+            <div class="stat-value">Overall</div>
+            <div class="stat-label">Average</div>
+          </div>
+        </div>
+      </header>
+
+      <section class="card">
+        <div class="card-head">
+          <h2>Session</h2>
+          <p>Compute results after all ballots are saved.</p>
+        </div>
+        <div class="grid two">
+          <div>
+            <label for="session-select">Session</label>
+            <select id="session-select"></select>
+          </div>
+          <div style="align-self: end;">
+            <button id="compute-button" type="button">Compute results</button>
+          </div>
+        </div>
+        <div id="results-message" class="notice" style="display: none;"></div>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <h2>Ratings</h2>
+          <p>Sorted by overall score from highest to lowest.</p>
+        </div>
+        <div id="results-table"></div>
+      </section>
+
+      <section class="card">
+        <div class="link-row">
+          <a href="index.html">Back to home</a>
+          <a href="vote.html">Go to voting</a>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>

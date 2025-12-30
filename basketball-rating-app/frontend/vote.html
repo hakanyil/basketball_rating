@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vote - Basketball Rating</title>
+    <link rel="stylesheet" href="assets/style.css" />
+    <script src="assets/vote.js" defer></script>
+  </head>
+  <body>
+    <div class="container">
+      <header class="hero">
+        <div>
+          <span class="badge">Ballot</span>
+          <h1>Vote</h1>
+          <p>Rank every other player and choose a gap label between each pair.</p>
+        </div>
+        <div class="hero-meta">
+          <div class="stat">
+            <div class="stat-value">Up/Down</div>
+            <div class="stat-label">Ranking</div>
+          </div>
+          <div class="stat">
+            <div class="stat-value">EQUAL</div>
+            <div class="stat-label">Gap option</div>
+          </div>
+        </div>
+      </header>
+
+      <section class="card">
+        <div class="card-head">
+          <h2>Selections</h2>
+          <p>Pick the session, voter, and the skill you are ranking.</p>
+        </div>
+        <div class="grid two">
+          <div>
+            <label for="session-select">Session</label>
+            <select id="session-select"></select>
+          </div>
+          <div>
+            <label for="voter-select">Voter</label>
+            <select id="voter-select"></select>
+          </div>
+          <div>
+            <label for="skill-select">Skill</label>
+            <select id="skill-select"></select>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <h2>Ranking</h2>
+          <p>Move players into order, then select gap labels between them.</p>
+        </div>
+        <div id="ranking" class="ranking"></div>
+        <div style="margin-top: 14px;">
+          <button id="submit-ballot" type="button">Submit ballot</button>
+        </div>
+        <div id="vote-message" class="notice" style="display: none;"></div>
+      </section>
+
+      <section class="card">
+        <div class="link-row">
+          <a href="index.html">Back to home</a>
+          <a href="results.html">View results</a>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>

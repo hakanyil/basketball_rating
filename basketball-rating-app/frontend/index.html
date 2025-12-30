@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Basketball Rating App</title>
+    <link rel="stylesheet" href="assets/style.css" />
+    <script src="assets/app.js" defer></script>
+  </head>
+  <body>
+    <div class="container">
+      <header class="hero">
+        <div>
+          <span class="badge">Initial rating</span>
+          <h1>Basketball Rating App</h1>
+          <p>Create players, launch a session, and collect peer rankings across five skills.</p>
+        </div>
+        <div class="hero-meta">
+          <div class="stat">
+            <div class="stat-value">5</div>
+            <div class="stat-label">Skills</div>
+          </div>
+          <div class="stat">
+            <div class="stat-value">3</div>
+            <div class="stat-label">Gap labels</div>
+          </div>
+        </div>
+      </header>
+
+      <section class="card">
+        <div class="card-head">
+          <h2>Players</h2>
+          <p>Add everyone once. IDs are generated automatically.</p>
+        </div>
+        <ul id="players-list" class="list"></ul>
+        <form id="player-form" class="grid two" autocomplete="off">
+          <div>
+            <label for="player-name">Add player</label>
+            <input id="player-name" type="text" placeholder="Player name" required />
+          </div>
+          <div style="align-self: end;">
+            <button type="submit">Add</button>
+          </div>
+        </form>
+        <div id="player-message" class="notice" style="display: none;"></div>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <h2>Sessions</h2>
+          <p>Create an initial rating session before voting.</p>
+        </div>
+        <div class="grid two">
+          <div>
+            <label for="session-select">Select session</label>
+            <select id="session-select"></select>
+          </div>
+          <div style="align-self: end;">
+            <button id="session-create" type="button">Create new session</button>
+          </div>
+        </div>
+        <div id="session-message" class="notice" style="display: none;"></div>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <h2>Quick links</h2>
+          <p>Pick a session above to prefill the links.</p>
+        </div>
+        <div class="link-row">
+          <a id="vote-link" href="vote.html">Go to voting</a>
+          <a id="results-link" href="results.html">View results</a>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>
